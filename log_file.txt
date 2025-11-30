@@ -1,0 +1,16 @@
+2025-Nov-30-16:12:30,ETL JOB has started
+2025-Nov-30-16:12:30,Extract phase started
+2025-Nov-30-16:12:30,Extract phase ended
+2025-Nov-30-16:12:30,The transformation phase has began
+2025-Nov-30-16:12:30,Transformation phase ended
+2025-Nov-30-16:12:30,This is the beginning of the loading process
+2025-Nov-30-16:12:30,This is the end of the Loading process
+2025-Nov-30-16:12:30,The ETL Job has ended
+2025-Nov-30-19:48:06,ETL JOB has started
+2025-Nov-30-19:48:06,Extract phase started
+2025-Nov-30-19:48:06,Extract phase ended
+2025-Nov-30-19:48:06,The transformation phase has began
+2025-Nov-30-19:48:06,Transformation phase ended
+2025-Nov-30-19:48:06,This is the beginning of the loading process
+2025-Nov-30-19:48:06,This is the end of the Loading process
+2025-Nov-30-19:48:06,The ETL Job has ended
